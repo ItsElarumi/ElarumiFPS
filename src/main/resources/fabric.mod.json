@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "elarumi_fps",
+  "version": "${version}",
+  "name": "Elarumi FPS",
+  "description": "A lightweight, purple-themed FPS counter for Minecraft.",
+  "authors": [
+    "Elarumi"
+  ],
+  "license": "CC0-1.0",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.elarumi.fps.ElarumiFpsClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
